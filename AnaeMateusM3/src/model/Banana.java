@@ -1,7 +1,7 @@
 package model;
 
 public class Banana extends ComplementoDecorator {
-    private static final double PRECO = 1.50;
+    private static final double preco = 1.50;
 
     public Banana(ItemAcai item) { super(item); }
 
@@ -9,5 +9,5 @@ public class Banana extends ComplementoDecorator {
     public String getDescricao() { return itemDecorado.getDescricao() + " + Banana"; }
 
     @Override
-    public double getPreco()     { return itemDecorado.getPreco() + PRECO; }
+    public double getPreco() { return itemDecorado.getPreco() + preco; }
 }

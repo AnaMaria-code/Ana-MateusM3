@@ -4,10 +4,10 @@ import java.util.Comparator;
 
 public class Pedido implements Comparable<Pedido> {
     private final Cliente cliente;
-    private ItemAcai item;           // substituiu ArrayList<ItemPedido>
+    private ItemAcai item; // substituiu ArrayList<ItemPedido>
     private boolean entrega;
     private final static double taxa_entrega = 10.00f;
-    private int formaPagamento;      // 1 = dinheiro, 2 = cartão/pix
+    private int formaPagamento; // 1 = dinheiro, 2 = cartão/pix
     private double valor;
     private double troco;
     private String data;

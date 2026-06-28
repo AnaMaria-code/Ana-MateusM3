@@ -1,7 +1,7 @@
 package model;
 
 public class Morango extends ComplementoDecorator {
-    private static final double PRECO = 2.00;
+    private static final double preco = 2.00;
 
     public Morango(ItemAcai item) { super(item); }
 
@@ -9,5 +9,5 @@ public class Morango extends ComplementoDecorator {
     public String getDescricao() { return itemDecorado.getDescricao() + " + Morango"; }
 
     @Override
-    public double getPreco()     { return itemDecorado.getPreco() + PRECO; }
+    public double getPreco()     { return itemDecorado.getPreco() + preco; }
 }

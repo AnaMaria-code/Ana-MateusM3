@@ -1,7 +1,7 @@
 package model;
 
 public class LeiteCondensado extends ComplementoDecorator {
-    private static final double PRECO = 3.00;
+    private static final double preco = 3.00;
 
     public LeiteCondensado(ItemAcai item) { super(item); }
 
@@ -9,5 +9,5 @@ public class LeiteCondensado extends ComplementoDecorator {
     public String getDescricao() { return itemDecorado.getDescricao() + " + Leite Condensado"; }
 
     @Override
-    public double getPreco()     { return itemDecorado.getPreco() + PRECO; }
+    public double getPreco()     { return itemDecorado.getPreco() + preco; }
 }
